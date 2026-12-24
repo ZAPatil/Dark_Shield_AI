@@ -199,7 +199,7 @@ npm run dev
 ## Contributors
 Saher ([@Saherpathan](https://github.com/Saherpathan))
 Anusha  ([@Anushajagod](https://github.com/Anushajagod))
-Zashi ([@zashi-handle](https://github.com/zashi-handle))
+Zashi ([@zashi-handle](https://github.com/ZAPatil))
 Pranathi ([@pranathi-handle](https://github.com/pranathi-handle))
 Meghna ([@meghna-handle](https://github.com/meghna-handle))
 
